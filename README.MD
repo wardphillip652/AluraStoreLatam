@@ -41,7 +41,7 @@ Si deseas replicar este análisis en tu entorno local:
 
 1. Clona este repositorio:
    ```bash
-   git clone [https://github.com/tu-usuario/alura-store-analysis.git](https://github.com/tu-usuario/alura-store-analysis.git)
+  https://github.com/wardphillip652/AluraStoreLatam
 
 
 2.Asegúrate de tener instaladas las dependencias necesarias:
@@ -53,3 +53,4 @@ pip install pandas matplotlib seaborn
 
 
 Autor: GianMarco
+
