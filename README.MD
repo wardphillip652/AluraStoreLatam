@@ -40,7 +40,7 @@ Tras procesar la información y generar las visualizaciones correspondientes, la
 Si deseas replicar este análisis en tu entorno local:
 
 1. Clona este repositorio:
-   ```bash
+
   https://github.com/wardphillip652/AluraStoreLatam
 
 
@@ -53,4 +53,5 @@ pip install pandas matplotlib seaborn
 
 
 Autor: GianMarco
+
 
